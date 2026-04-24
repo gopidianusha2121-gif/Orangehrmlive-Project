@@ -7,7 +7,6 @@ from utilities.customlogger import LogGen
 
 logger = LogGen.loggen()
 
-
 def test_add_employee(login_page, driver):
     logger.info("****** Test Add Employee Started ******")
     # -------- LOGIN --------

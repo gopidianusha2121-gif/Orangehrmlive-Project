@@ -5,6 +5,7 @@ logger = LogGen.loggen()
 
 
 # ----- VALID LOGIN TEST -----
+@pytest.mark.smoke
 @pytest.mark.parametrize("username,password", [("Admin", "admin123")])
 # here we are passing login_page fixture from conftest.py which will
 # create an object of Loginpage class from  login_page.py and initialize driver
@@ -20,6 +21,7 @@ def test_valid_login(login_page, username, password):
 
 
 # ----- INVALID LOGIN TESTS -----
+@pytest.mark.regression
 @pytest.mark.parametrize("username,password", [
     ("Admin", "pass123"),
     ("admin123", "admin123"),
